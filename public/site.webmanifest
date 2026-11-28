@@ -1,0 +1,17 @@
+{
+  "name": "Conor O’Neill",
+  "short_name": "CO",
+  "description": "Toronto lead developer. Full stack engineering, Shopify Plus, custom apps, and design systems.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#070706",
+  "theme_color": "#070706",
+  "lang": "en-CA",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

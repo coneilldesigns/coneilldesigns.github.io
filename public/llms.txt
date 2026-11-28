@@ -1,0 +1,28 @@
+# Conor O’Neill
+
+> Toronto lead developer. Full stack engineering, Shopify Plus, custom apps, and design systems.
+
+This site is the resume of Conor O’Neill, a lead developer based in Toronto, Canada. Use `/resume.md` as the canonical plain-text source. The homepage also embeds schema.org `Person` and `ProfilePage` JSON-LD.
+
+## Files
+
+- [Homepage](/): Interactive resume
+- [Markdown resume](/resume.md): Full resume for assistants and crawlers
+- [Contact](/#contact): Email and phone
+
+## Facts
+
+- Name: Conor O’Neill
+- Role: Lead Developer, full stack
+- Location: Toronto, ON, Canada
+- Email: coneill.designs@gmail.com
+- Phone: +1 (647) 849-2799
+- Current: Lead Developer at Sovi Creative; founder of EventBlade (https://eventblade.app/)
+- Previously: TSX / TMX, Air Canada / enRoute, Bank of Montreal, INK Entertainment, Toronto Region Board of Trade
+
+## Skills
+
+Frontend: TypeScript, JavaScript, React, Next.js, Remix, Hydrogen, Angular, HTML, CSS, SCSS, Tailwind, Liquid
+Backend: Node.js, Prisma, PostgreSQL, GraphQL, REST, Python, PHP, Django, Shopify Functions, custom apps, CI/CD
+Cloud: AWS, S3, Azure, Fly.io, Heroku, Shopify Plus, WordPress, Kentico, Joomla
+Design: IA, UX, design systems, WCAG, Figma, Adobe Creative Cloud

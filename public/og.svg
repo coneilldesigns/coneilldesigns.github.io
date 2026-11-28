@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#070706"/>
+  <g stroke="#d8ff4a" stroke-opacity="0.07" stroke-width="1">
+    <path d="M0 90h1200M0 180h1200M0 270h1200M0 360h1200M0 450h1200M0 540h1200"/>
+    <path d="M90 0v630M180 0v630M270 0v630M360 0v630M450 0v630M540 0v630M630 0v630M720 0v630M810 0v630M900 0v630M990 0v630M1080 0v630"/>
+  </g>
+  <path d="M48 48h28M48 48v28M1152 48h-28M1152 48v28M48 582h28M48 582v-28M1152 582h-28M1152 582v-28" fill="none" stroke="#d8ff4a" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="80" y="168" fill="#d8ff4a" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="6">LEAD DEVELOPER  /  TORONTO</text>
+  <text x="80" y="310" fill="#f3eee4" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="800">Conor O&#8217;Neill</text>
+  <text x="80" y="392" fill="#b8b1a5" font-family="Helvetica, Arial, sans-serif" font-size="28">Full stack engineering, Shopify Plus, and design systems.</text>
+  <text x="80" y="548" fill="#6f6a62" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="3">coneill.designs@gmail.com</text>
+</svg>
